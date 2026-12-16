@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Модульный сайт на HTML и CSS</title>
+  <link rel="stylesheet" href="./styles/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">Brand<span class="logo__accent">UI</span></a>
+      <nav class="nav">
+        <a href="#features" class="nav__link">Преимущества</a>
+        <a href="#pricing" class="nav__link">Тарифы</a>
+        <a href="#contact" class="nav__link">Контакты</a>
+      </nav>
+      <a href="#contact" class="btn btn--primary btn--sm">Начать</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__inner">
+        <span class="badge">Версия 2.0 доступна</span>
+        <h1 class="hero__title">Создавайте быстрые сайты из готовых блоков</h1>
+        <p class="hero__subtitle">Чистая архитектура без лишних зависимостей. Легко масштабируется, адаптируется под любые экраны и настраивается через CSS-переменные.</p>
+        <div class="hero__actions">
+          <a href="#pricing" class="btn btn--primary">Посмотреть тарифы</a>
+          <a href="#features" class="btn btn--outline">Узнать больше</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <h2 class="section__title">Ключевые компоненты</h2>
+        <div class="grid grid--3">
+          
+          <article class="card">
+            <div class="card__icon">⚡</div>
+            <h3 class="card__title">Высокая скорость</h3>
+            <p class="card__text">Никаких тяжелых фреймворков. Только нативный HTML5 и современный CSS3 для мгновенной загрузки.</p>
+          </article>
+
+          <article class="card">
+            <div class="card__icon">🎨</div>
+            <h3 class="card__title">CSS-переменные</h3>
+            <p class="card__text">Измените основной цвет или скругление углов в одном месте, и весь интерфейс обновится автоматически.</p>
+          </article>
+
+          <article class="card">
+            <div class="card__icon">📱</div>
+            <h3 class="card__title">Адаптивность</h3>
+            <p class="card__text">Сетка на базе CSS Grid сама подстраивается под смартфоны, планшеты и широкие мониторы.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section section--gray">
+      <div class="container">
+        <h2 class="section__title">Тарифные планы</h2>
+        <div class="grid grid--2">
+          
+          <div class="card card--pricing">
+            <h3 class="card__title">Базовый</h3>
+            <div class="card__price">0 ₽ <span>/ мес</span></div>
+            <ul class="card__list">
+              <li>✓ Базовые компоненты</li>
+              <li>✓ Адаптивная сетка</li>
+              <li>✓ Поддержка сообщества</li>
+            </ul>
+            <a href="#contact" class="btn btn--outline btn--full">Выбрать</a>
+          </div>
+
+          <div class="card card--pricing card--featured">
+            <span class="badge badge--accent">Популярный</span>
+            <h3 class="card__title">Профессиональный</h3>
+            <div class="card__price">1 900 ₽ <span>/ мес</span></div>
+            <ul class="card__list">
+              <li>✓ Все компоненты и шаблоны</li>
+              <li>✓ Темная тема из коробки</li>
+              <li>✓ Приоритетная поддержка</li>
+            </ul>
+            <a href="#contact" class="btn btn--primary btn--full">Выбрать</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container container--sm">
+        <h2 class="section__title">Оставить заявку</h2>
+        <form class="form card">
+          <div class="form__group">
+            <label for="name" class="form__label">Ваше имя</label>
+            <input type="text" id="name" class="form__input" placeholder="Иван Иванов" required>
+          </div>
+          <div class="form__group">
+            <label for="email" class="form__label">Email</label>
+            <input type="email" id="email" class="form__input" placeholder="ivan@example.ru" required>
+          </div>
+          <div class="form__group">
+            <label for="message" class="form__label">Сообщение</label>
+            <textarea id="message" rows="4" class="form__input" placeholder="Расскажите о вашей задаче..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Отправить</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">© 2026 BrandUI. Все права защищены.</p>
+      <div class="footer__links">
+        <a href="#">Политика конфиденциальности</a>
+        <a href="#">Telegram</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
